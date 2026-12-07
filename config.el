@@ -34,11 +34,7 @@
 (setq doom-font (font-spec :family "Iosevka" :size 12 :weight 'regular))
 (setq doom-symbol-font (font-spec :family "Noto Color Emoji" :size 12 :weight 'regular))
 
-;; prefer Iosevka for mathematical character
-(after! doom
-  (set-fontset-font t 'mathematical
-                    (font-spec :family "Iosevka" :size 12)
-                    nil 'prepend))
+(setq doom-unicode-font (font-spec :family "JuliaMono" :size 25))
 
 
 ;; There are two ways to load a theme. Both assume the theme is installed and
