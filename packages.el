@@ -27,6 +27,8 @@
   :recipe (:host github :repo "ppareit/graphviz-dot-mode"))
 (package! obsidian)
 (package! pr-review)
+;; typst: https://codeberg.org/meow_king/typst-ts-mode/wiki/Installation.md
+(package! typst-ts-mode :recipe (:host codeberg :repo "meow_king/typst-ts-mode"))
 
 ;; To install a package directly from a remote git repo, you must specify a
 ;; `:recipe'. You'll find documentation on what `:recipe' accepts here:

@@ -562,3 +562,14 @@
         "o" #'obsidian-follow-link-at-point
         "p" #'obsidian-jump
         "b" #'obsidian-backlink-jump))
+
+;; = Typst =====================================================================
+
+(use-package! typst-ts-mode
+  :mode ("\\.typ\\'" . typst-ts-mode)
+  :hook (typst-ts-mode . lsp-deferred)
+  :config
+  (setq typst-ts-mode-indent-offset 2))
+
+(after! lsp-mode
+  (setq lsp-typst-server-command '("tinymist")))
