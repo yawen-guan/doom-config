@@ -61,6 +61,7 @@ Can be an integer to determine the exact padding."
    (dark-cyan  (doom-lighten cyan 0.4))
    (light-violet '("#ece6fa" "#e1dbf5" "lightmagenta"))
    (gray-violet  '("#aca3c7" "#aca3c7" "darkmagenta"))
+   (pale-indigo  '("#d1d1e3" "#d1d1e3" "lightblue"))
 
    ;; face categories
    (highlight      blue)
@@ -158,7 +159,9 @@ Can be an integer to determine the exact padding."
    (treemacs-git-untracked-face :foreground yellow)
    ;;;; whitespace <built-in>
    (whitespace-tab :background (doom-lighten base0 0.6)
-                   :foreground comments))
+                   :foreground comments)
+   ;;;; proof-general
+   (proof-locked-face :background pale-indigo))
 
   ;; --- variables --------------------------
   ;; ()

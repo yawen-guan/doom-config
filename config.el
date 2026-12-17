@@ -210,9 +210,15 @@
 
 ;; Proof General
 
-;; Colors
-(custom-set-faces!
-  '(proof-locked-face    :background "#d1d1e3"))   ;; current locked region
+(defun my/rocq-hl-line-range ()
+  "Highlight only the unprocessed portion of the current line."
+  (let ((beg (line-beginning-position))
+        (end (line-beginning-position 2))
+        (locked-end (proof-unprocessed-begin)))
+    (cons (min end (max beg locked-end)) end)))
+
+(add-hook! 'coq-mode-hook
+  (setq-local hl-line-range-function #'my/rocq-hl-line-range))
 
 ;; Set hybrid window display.
 (setq-default proof-three-window-mode-policy 'hybrid)
